@@ -24,13 +24,13 @@ When you select a view, Qodat will automatically switch to the scene associated 
 
 Nodes can implement scene providers that define an (interactable) element for the type of view it is providing for. There are currently three types of providers implemented.
 
-* [TreeItemProvider](https://github.com/Qodat/qodat/blob/master/src/main/kotlin/stan/qodat/scene/provider/TreeItemProvider.kt)
+* [TreeItemProvider](https://github.com/Qodat/qodat/blob/master/src/main/kotlin/stan/qodat/scene/provider/TreeItemProvider.kt):
 Nodes implementing this provider will be added to the scene tree view.
 
-* [SceneNodeProvider](https://github.com/Qodat/qodat/blob/master/src/main/kotlin/stan/qodat/scene/provider/SceneNodeProvider.kt)
+* [SceneNodeProvider](https://github.com/Qodat/qodat/blob/master/src/main/kotlin/stan/qodat/scene/provider/SceneNodeProvider.kt):
 Nodes implementing this provider will be added to the scene canvas.
 
-* [ViewNodeProvider](https://github.com/Qodat/qodat/blob/master/src/main/kotlin/stan/qodat/scene/provider/ViewNodeProvider.kt)
+* [ViewNodeProvider](https://github.com/Qodat/qodat/blob/master/src/main/kotlin/stan/qodat/scene/provider/ViewNodeProvider.kt):
 Nodes implementing this provider can be added to a [ViewNodeListView](https://github.com/Qodat/qodat/blob/master/src/main/kotlin/stan/qodat/scene/control/ViewNodeListView.kt).
 
 ### Scene `Nodes` tree view
