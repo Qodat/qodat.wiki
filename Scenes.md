@@ -22,21 +22,21 @@ When you select a view, Qodat will automatically switch to the scene associated 
 
 ### Scene providers
 
-Nodes can implement scene providers that define an (interactable) element for the type of view it is providing for. There are currently tree types of providers implemented.
+Nodes can implement scene providers that define an (interactable) element for the type of view it is providing for. There are currently three types of providers implemented.
 
-* [TreeItemProvider](https://github.com/Qodat/qodat/blob/ba866867a7ee56f34c2c1edd54db084592ba9128/src/main/kotlin/stan/qodat/scene/provider/TreeItemProvider.kt)
+* [TreeItemProvider](https://github.com/Qodat/qodat/blob/master/src/main/kotlin/stan/qodat/scene/provider/TreeItemProvider.kt)
 Nodes implementing this provider will be added to the scene tree view.
 
-* [SceneNodeProvider](https://github.com/Qodat/qodat/blob/ba866867a7ee56f34c2c1edd54db084592ba9128/src/main/kotlin/stan/qodat/scene/provider/SceneNodeProvider.kt)
+* [SceneNodeProvider](https://github.com/Qodat/qodat/blob/master/src/main/kotlin/stan/qodat/scene/provider/SceneNodeProvider.kt)
 Nodes implementing this provider will be added to the scene canvas.
 
-* [ViewNodeProvider](https://github.com/Qodat/qodat/blob/ba866867a7ee56f34c2c1edd54db084592ba9128/src/main/kotlin/stan/qodat/scene/provider/ViewNodeProvider.kt)
-Nodes implementing this provider can be added to a [ViewNodeListView](https://github.com/Qodat/qodat/blob/ba866867a7ee56f34c2c1edd54db084592ba9128/src/main/kotlin/stan/qodat/scene/control/ViewNodeListView.kt).
+* [ViewNodeProvider](https://github.com/Qodat/qodat/blob/master/src/main/kotlin/stan/qodat/scene/provider/ViewNodeProvider.kt)
+Nodes implementing this provider can be added to a [ViewNodeListView](https://github.com/Qodat/qodat/blob/master/src/main/kotlin/stan/qodat/scene/control/ViewNodeListView.kt).
 
 ### Scene `Nodes` tree view
 <img width="264" alt="Scene `Nodes` tree view" src="https://user-images.githubusercontent.com/10871975/186027436-5ca81c95-2154-49de-b030-7d52341acff3.png">
 
-Every node added to a scene that implements a [TreeItemProvider](https://github.com/Qodat/qodat/blob/ba866867a7ee56f34c2c1edd54db084592ba9128/src/main/kotlin/stan/qodat/scene/provider/TreeItemProvider.kt) is added to the tree view. 
+Every node added to a scene that implements a [TreeItemProvider](https://github.com/Qodat/qodat/blob/master/src/main/kotlin/stan/qodat/scene/provider/TreeItemProvider.kt) is added to the tree view. 
 
 
 
